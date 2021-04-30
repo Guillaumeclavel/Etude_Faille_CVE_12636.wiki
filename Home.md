@@ -27,6 +27,8 @@ Avec la ligne de commande de suivante`docker-compose up`
 `docker container run -d --name couchdb-sandbox -p 5984:5984 couchdb:1.6.1`
 
 ## 2) Vérification de la création du serveur:
+### Statut du container 
+[](./images/Status_Docker.PNG)
 ### En ligne de commande via CURL
 `curl -X GET http://localhost:5984`
 Tuto Curl disponible ici -> https://curl.se/docs/httpscripting.html  
