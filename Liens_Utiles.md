@@ -11,3 +11,10 @@
 - [Depot GitHUB associé à la faille](https://github.com/search?q=CVE-2017-12635)
 # Source Faille 12636
 - [Depot GitHUB associé à la faille](https://github.com/search?q=CVE-2017-12636)
+- [Exploitation Faille en ligne de commande](https://www.octority.com/2017/05/16/from-couchdb-admin-to-remote-code-execution/)
+# Reverse-shell 
+- [Explication du principe](https://www.asafety.fr/reverse-shell-one-liner-cheat-sheet/#)
+- [hacking tuto](https://www.hackingtutorials.org/networking/hacking-netcat-part-2-bind-reverse-shells/)
+
+# Commande shell
+ [Netstat](https://en.wikipedia.org/wiki/Netstat)

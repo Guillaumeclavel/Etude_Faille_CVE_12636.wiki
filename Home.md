@@ -72,9 +72,38 @@ Ne fonctionne pas car pas de droit.
 `curl -X DELETE http://guest:guest@localhost:5984/new_records`  
 Fonctionne car utilisation d'un compte admin créé précédement (Escalade de privilege)
 ## ETAPE 3 : Exploitation de la faille 12636
+Maintenant que le serveur couchdb est installé, nous allons essayer une fonctionnalité de couchdb pour excecuter une commande shell
+On va essayer de l'exploiter suivant 3 pistes: 
+1) "command Curl"
+2) " script python command simple "ip" or "ifconfig"
+1) "script python shell reverse"
+
+### Command Curl
+- Mise en place d'un Port pour l'écoute
+A partir d'une fenetre de commande, on lance la commande suivante : 
+`nc -lvvp 1420`
+ ![ecoute](./images/Capture6_EcoutePort1420.PNG)
+### Analyse des ports utilisés sur la VM
+![SocketAnalyse](./images/Capture5_Analyse_Port_Communication.PNG)  
+Avec la commande : `sudo netstat -tunlp`
+- On observe que le programme Python se situe sur le port 6080
+- L'adresse locale 0.0.0.0:1420 est bien sur écoute protocole tcp et tcp6
+- le docker-proxy ecoute sur le port 5984 
+### Ajout d'un script de command 
+![Command_Curl](./images/CaptureEcran_Command_Curl.PNG)
+Envoyer via une commande shell l'information "ifconfig" sur l'adresse ip/port précisé
+--> On remarque que le commande, n'est pas comprise 
+### Command sur la base script PYTHON
+
+On se place dans le repertoire suivant et on lance `code .` 
+![LancementPython](./images/Capture7_Python.PNG)
+
+on lance un terminal depuis Python
+![TerminalPython](./images/Capture7_Python_terminal.PNG)  
+
 L'objectif est de démontrer que l'on peut introduire des commandes shell
 
-
+![TerminalPython](./images/Capture8_Result_Python.PNG) 
 
 suppression (Je n'y arrive pas)
 docker images pour voir les dockers
