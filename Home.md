@@ -28,7 +28,7 @@ Avec la ligne de commande de suivante`docker-compose up`
 
 ## 2) Vérification de la création du serveur:
 ### Statut du container 
-[](./images/Status_Docker.PNG)
+[](./images/Status_Docker.png)
 ### En ligne de commande via CURL
 `curl -X GET http://localhost:5984`
 Tuto Curl disponible ici -> https://curl.se/docs/httpscripting.html  
