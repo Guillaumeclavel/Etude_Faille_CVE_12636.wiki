@@ -1,5 +1,9 @@
 # ****Welcome to the Etude_Faille_CVE_12635_12636 wiki!****
-Travail réalisé dans le cadre du certificat SEOC 2020/2021
+Etude de cas dans le cadre du certificat SEOC 2020/2021 
+
+****PoC de CVE-2017-12635 (Apache CouchDB 1.7.0 / 2.x <2.1.1) - Escalade de privilèges à distance****
+****PoC de CVE-2017-12636 (Apache CouchDB 1.7.0 / 2.x <2.1.1) - Escalade de privilèges à distance****
+réalisé par: 
 - julien.roussely@sfr.fr 
 - couliou.yannick@gmail.com 
 - julien.raoux64@sfr.fr
@@ -68,6 +72,10 @@ Ne fonctionne pas car pas de droit.
 `curl -X DELETE http://guest:guest@localhost:5984/new_records`  
 Fonctionne car utilisation d'un compte admin créé précédement (Escalade de privilege)
 ## ETAPE 3 : Exploitation de la faille 12636
+L'objectif est de démontrer que l'on peut introduire des commandes shell
+
+
+
 suppression (Je n'y arrive pas)
 docker images pour voir les dockers
 docker stop 4138cbdb4df8 pour stopper le docker concerné
