@@ -1,2 +1,2 @@
-[Notions/vocabulaire](./Notions_Vocab.md)  
-[Liens Utiles](./Liens_Utiles.md)
+[Notions/vocabulaire](./Notions_Vocab)  
+[Liens Utiles](./Liens_Utiles)
