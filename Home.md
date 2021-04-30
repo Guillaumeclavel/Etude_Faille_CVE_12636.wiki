@@ -91,8 +91,7 @@ Pour exploiter cette faille, on va de la mettre en évidence suivant 3 pistes:
 -    En ligne de commande CURL  
     ![Command_Curl](./images/CaptureEcran_Command_Curl.PNG)
     On cherche à détourner une fonctionnalité de Couchdb, qui autorise la définition de son propre language pour l'appel des fonction "Map/reduce".
-    L'idée est de détourner cette fonctionnalité en déclarant des taches "shell", executé lors de l'appel de ces fonctions.
-    
+    L'idée est de détourner cette fonctionnalité en déclarant des taches "shell", executé lors de l'appel de ces fonctions.  
     (javascript, coffeescript, cmd ==> Commande shell)
     ![Language_declaré](./images/Declaration_language_BDD.PNG)
 Envoyer via une commande shell l'information "ifconfig" sur l'adresse ip/port précisé
