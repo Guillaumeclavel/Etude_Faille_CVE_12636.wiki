@@ -21,7 +21,7 @@ Extraction de l'archive dans le repertoire ****Home****
 ![Extract](./images/Capture2_Extract.PNG) 
 ## Etape 1) Lancement du docker serveur "couchdb"
 ### Via le docker-compose
-Avec la ligne de commande de suivante`docker-compose up`  
+Avec la ligne de commande suivante : `docker-compose up`  
 ![DockerCompose](./images/Capture3_Docker_compose_lancement.PNG)
 ### Alternative en ligne de commande
 Ici version 1.6.1, toujours sur le port 5984
