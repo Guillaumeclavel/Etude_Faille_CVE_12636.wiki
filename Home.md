@@ -27,7 +27,7 @@ Avec la ligne de commande suivante : `docker-compose up`
 Ici version 1.6.1, toujours sur le port 5984
 `docker container run -d --name couchdb-sandbox -p 5984:5984 couchdb:1.6.1`
 ### Vérification de la création du serveur
-- Statut du container  ![Status_Docker](./images/Status_Docker.PNG)
+- Statut du container  ![Status_Docker](./images/Status_Docker2.PNG)
 - Ou, en ligne de commande via CURL
 `curl -X GET http://localhost:5984`
     >   Retour du site   
