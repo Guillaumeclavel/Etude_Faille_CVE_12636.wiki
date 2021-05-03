@@ -80,8 +80,8 @@ L'objectif de cet exploit est de montrer que l'on peut lancer des commandes "she
 
 On va chercher à mettre en évidence cette faille via 3 modes : 
 1) *Command Curl*
-2) *Script python, avec commande simple "ip" or "ifconfig"*
-3) *Script python avec tentative de shell reverse*
+2) *Script python `Exploit_12636.py`, avec commande simple "ip" or "ifconfig"*
+3) *Script python `RedTeamWing/exp.py` avec tentative de shell reverse*
 
 ### 0) Principe de la   Mise en place d'observateur : 
 -   #### Mécanisme recherché  
