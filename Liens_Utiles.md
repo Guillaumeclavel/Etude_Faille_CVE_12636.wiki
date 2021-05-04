@@ -16,7 +16,7 @@
 - [Explication du principe](https://www.asafety.fr/reverse-shell-one-liner-cheat-sheet/#)
 - [hacking tuto](https://www.hackingtutorials.org/networking/hacking-netcat-part-2-bind-reverse-shells/)
 # Commande shell
- [Netstat](https://en.wikipedia.org/wiki/Netstat)
+- [Netstat](https://en.wikipedia.org/wiki/Netstat)
 # Recommandation SSI 
 - [Recommandation Site WEB](https://www.ssi.gouv.fr/uploads/2013/05/anssi-guide-recommandations_mise_en_oeuvre_site_web_maitriser_standards_securite_cote_navigateur-v2.0.pdf)  
 - [PSSI CNRS](http://www.dr8.cnrs.fr/dr_a_votre_service/sti/securite_systeme/documents/PSSI_ensemble_des_regles-niveau%202.pdf)
