@@ -1,4 +1,4 @@
-# Etape 2 : Escalade de Privilege {Mise en en évidence de la faille 12635}
+# Etape 3 : Escalade de Privilege {Mise en en évidence de la faille 12635}
 ## Vérification des bases de données créées:
 `curl -X GET http://localhost:5984/_all_dbs`
  >   Ligne de commande permettant de voir toutes les bases de données créées

@@ -1,4 +1,4 @@
-# Etape 1) Lancement du docker serveur "couchdb"
+# Etape 2) Lancement du docker serveur "couchdb"
 ## Via le docker-compose
 Avec la ligne de commande suivante : `docker-compose up`  
 ![DockerCompose](./images/Capture3_Docker_compose_lancement.PNG)

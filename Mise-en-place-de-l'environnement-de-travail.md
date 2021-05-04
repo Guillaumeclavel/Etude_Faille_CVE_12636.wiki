@@ -1,4 +1,4 @@
-# Etape 0 : Mise en place de l'environnement de travail
+# Etape 1 : Mise en place de l'environnement de travail
 ## Travail sécurisé via une box Vagrant
  `viardots /ensimagsecu` sur PC Ensimag via connection SSH
 ## Téléchargement depot GITHUB depuis la machine virtuelle
