@@ -32,3 +32,6 @@
 
 ****Un utilisateur mal intentionné peut donc "outre passer" les restrictions souhaitées par l'administrateur**  
  **>     Escalade de privilège****
+
+Remarques de Julien Roussely : 
+démarrer l'expérimentation en étant sûr que les 2 dockers lancés par le docker-compose ont bien été supprimés après une dernière mise en oeuvre. On fait (docker ps -a) pour vérifier les dockers qui tournent. Si l'un ou les 2 dockers tournent encore alors il faut les arrêter (docker stop <Id docker>) puis les détruire (docker rm <Id docker>).
