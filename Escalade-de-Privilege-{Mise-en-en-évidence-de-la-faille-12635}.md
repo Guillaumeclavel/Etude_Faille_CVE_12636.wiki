@@ -35,3 +35,4 @@
 
 Remarques de Julien Roussely : 
 démarrer l'expérimentation en étant sûr que les 2 dockers lancés par le docker-compose ont bien été supprimés après une dernière mise en oeuvre. On fait (docker ps -a) pour vérifier les dockers qui tournent. Si l'un ou les 2 dockers tournent encore alors il faut les arrêter (docker stop <Id docker>) puis les détruire (docker rm <Id docker>).
+En ce qui me concerne je n'ai pas un profil adminitrateur par défaut au début de l'expérimentation (je n'ai pas accès à la base). J'obtiens l'accès en créant le compte guest.
